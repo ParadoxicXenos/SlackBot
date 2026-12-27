@@ -51,7 +51,7 @@ const app = new App({
                     }
                     if (msg.includes("ram") == true){
                         await say({
-                            text: "RAM? Send it to me pls?",
+                            text: "RAM? Send it to <@U0B0MK8A6JY> pls?",
                             thread_ts: message.thread_ts ?? message.ts,
                         });
                         const response = await client.reactions.add({
@@ -62,7 +62,7 @@ const app = new App({
                     }
                     if (msg.includes("wam") == true){
                         await say({
-                            text: "RAM? Send it to @Mehroz pls?",
+                            text: "RAM? Send it to <@U0B0MK8A6JY> pls?",
                             thread_ts: message.thread_ts ?? message.ts,
                         });
                         const response = await client.reactions.add({
